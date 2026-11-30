@@ -2577,7 +2577,7 @@ const ultimateData = {
                                 questionHeading: 'Insert a node in DLL',
                                 questionLink: '',
                                 gfgLink:
-                                    'https://practice.geeksforgeeks.org/problems/stickler-theif-1587115621/1',
+                                    'https://practice.geeksforgeeks.org/problems/insert-a-node-in-doubly-linked-list/1',
                                 leetCodeLink: '',
                                 youTubeLink: '',
                                 isDone: false,
@@ -2590,7 +2590,7 @@ const ultimateData = {
                                 questionHeading: 'Delete a node in DLL',
                                 questionLink: '',
                                 gfgLink:
-                                    'https://practice.geeksforgeeks.org/problems/closest-number5728/1',
+                                    'https://practice.geeksforgeeks.org/problems/delete-node-in-doubly-linked-list/1',
                                 leetCodeLink: '',
                                 youTubeLink: '',
                                 isDone: false,
@@ -2926,7 +2926,7 @@ const ultimateData = {
                                 questionLink:
                                     'https://takeuforward.org/data-structure/reverse-linked-list-in-groups-of-size-k/',
                                 gfgLink:
-                                    'https://practice.geeksforgeeks.org/problems/find-pairs-with-given-sum-in-doubly-linked-list/1',
+                                    'https://practice.geeksforgeeks.org/problems/reverse-a-linked-list-in-groups-of-given-size/1',
                                 leetCodeLink:
                                     'https://leetcode.com/problems/reverse-nodes-in-k-group/',
                                 youTubeLink:
